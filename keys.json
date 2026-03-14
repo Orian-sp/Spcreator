@@ -1,0 +1,13 @@
+{
+  "keys": {
+    "CE8A-PE59-2698-7YMH": {
+      "type": "lifetime",
+      "expires": null,
+      "revoked": false,
+      "created": "2026-03-14T17:17:42.588Z",
+      "machine_id": "d0152aa87de14ec49aab570ad45fa196",
+      "last_seen": "2026-03-14",
+      "first_used": "2026-03-14T17:17:48.286Z"
+    }
+  }
+}
